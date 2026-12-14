@@ -24,7 +24,7 @@ sudo mkdir -p $UPLD; sudo chown $USER: $UPLD;
 cp -f example.env docker-compose.yml $WDIR
 
 PGDIR=$WDIR/postgres
-cat<<dotenvf >$WDIR/.env
+cat<<dotenv >$WDIR/.env
 # You can find documentation for all the supported env variables at https://immich.app/docs/install/environment-variables
  
 # The location where your uploaded files are stored
@@ -47,7 +47,7 @@ DB_PASSWORD=$DBPASSWD
 ###################################################################################
 DB_USERNAME=postgres
 DB_DATABASE_NAME=immich
-dotenvf
+dotenv
 
 cat<<ende
 =================================================================================================
