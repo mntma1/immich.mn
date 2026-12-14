@@ -2,16 +2,16 @@
 # Created by Manfred - 29.08.2025 05:28 Uhr
 
 clear
-echo Hier liegt dann die docker-compose.yml Datei. Bei mir ligt das immer unter: /opt/immich-app
+echo Hier liegt dann die docker-compose.yml Datei. Bei mir liegt das immer unter: /opt/immich-app
 read -p 'Wo soll das docker-compose.yml und das .env hin?: ' WDIR
 echo
 echo Hier werden die Media-Dateien abgelegt.
 echo Dort sollte sollte genung Speicherplatz zur Verfügung stehen.
-echo z.B.: /home/immichUpload
+echo z.B.: /home/immichUpload oder /mnt/ssd
 read -p 'Das Upload-Verzeicnis bitte: ' UPLD
 echo
 echo Für Deuschland "Europe/Berlin" 
-echo Für dir Schweiz "Europe/Zurich" 
+echo Für dir Schweiz "Europe/Zurich"
 read -p 'Die Zeit Zone bitte: ' TZN
 echo
 echo Nur [A-Za-z,0-9], Ohne Lücken oder Sonderzeichen
@@ -37,7 +37,7 @@ DB_DATA_LOCATION=$PGDIR
 TZ=$TZN
  
 # The Immich version to use. You can pin this to a specific version like "v1.71.0"
-IMMICH_VERSION="v2.0.1"
+IMMICH_VERSION="v2.1.0"
  
 # Connection secret for postgres. You should change it to a random password
 # Please use only the characters `A-Za-z0-9`, without special characters or spaces
