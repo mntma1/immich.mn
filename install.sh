@@ -63,7 +63,7 @@ Führe nun folgende Befehle aus:
 Login: http://$(hostname -I | awk '{print $1}' | cut -d/ -f1):2283
 
 ........Viel Spaß :)
-
+Hallo Test
 =================================================================================================
 ende
 exit 0
